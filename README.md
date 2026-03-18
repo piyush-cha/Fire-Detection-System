@@ -21,8 +21,8 @@ You need Python installed on your system.
 
 1. **Clone or Download the Project**:
    ```bash
-   git clone [<your-github-repo-url>](https://github.com/piyush-cha/Fire-Detection-System.git)
-   cd "Fire-Detection-System"
+   git clone https://github.com/piyush-cha/Fire-Detection-System.git
+   cd Fire-Detection-System
    ```
 
 2. **Install the Required Libraries**:
